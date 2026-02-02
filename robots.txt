@@ -1,0 +1,22 @@
+# Robots.txt - Bouyé Moules Saint-Tropez
+# https://www.moules-bouye.fr/robots.txt
+
+User-agent: *
+Allow: /
+
+# Bloquer les dossiers non-nécessaires
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /.git/
+
+# Autoriser tous les fichiers importants
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Sitemap XML
+Sitemap: https://www.moules-bouye.fr/sitemap.xml
+
+# Crawl-delay pour ne pas surcharger le serveur
+Crawl-delay: 1
+```

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Page d'accueil -->
+  <url>
+    <loc>https://www.moules-bouye.fr/</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.moules-bouye.fr/images/og-bouye.jpg</image:loc>
+      <image:title>Bouyé - Moules de Bouchot Saint-Tropez</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moules-bouye.fr/images/moules-label-rouge.jpg</image:loc>
+      <image:title>Moules de Bouchot Label Rouge AOP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moules-bouye.fr/images/moules-bio.jpg</image:loc>
+      <image:title>Moules Bio certifiées</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moules-bouye.fr/images/moules-pretes.jpg</image:loc>
+      <image:title>Moules prêtes à cuire</image:title>
+    </image:image>
+  </url>
+  
+</urlset>
